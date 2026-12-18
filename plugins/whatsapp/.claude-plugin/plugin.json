@@ -1,6 +1,6 @@
 {
   "name": "whatsapp",
   "displayName": "WhatsApp",
-  "version": "0.6.1",
-  "description": "Ask Claude about your own WhatsApp. The connector is read-only and never sends. Sign in to use it."
+  "version": "0.7.0",
+  "description": "Ask Claude about your own WhatsApp. It reads your chats and sends the text messages you ask it to. Sign in to use it."
 }

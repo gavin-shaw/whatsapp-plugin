@@ -1,12 +1,12 @@
 {
   "name": "whatsapp-plugin",
-  "description": "Ask Claude about your own WhatsApp. It reads your chats and sends the text messages you ask it to.",
+  "description": "Ask Claude about your own WhatsApp. It reads your chats and sends the messages and files you ask it to.",
   "owner": { "name": "gavin-shaw" },
   "plugins": [
     {
       "name": "whatsapp",
       "source": "./plugins/whatsapp",
-      "description": "Ask Claude about your own WhatsApp. It reads your chats and sends the text messages you ask it to. Sign in to use it."
+      "description": "Ask Claude about your own WhatsApp. It reads your chats and sends the messages and files you ask it to. Sign in to use it."
     }
   ]
 }
